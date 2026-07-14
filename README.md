@@ -61,7 +61,7 @@ on macOS or CPU support on other platforms.
 
 ```yaml
 dependencies:
-  dart_vector_embedding: ^0.1.0
+  dart_vector_embedding: ^0.1.1
 ```
 
 ### 2. Import the package

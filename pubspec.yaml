@@ -1,5 +1,5 @@
 name: dart_vector_embedding
-version: 0.1.0
+version: 0.1.1
 description: Cross-platform Dart Native GGUF embeddings via llama.cpp with shared per-model concurrency and native async callbacks.
 homepage: https://github.com/ktwosoft/dart_vector_embedding
 repository: https://github.com/ktwosoft/dart_vector_embedding

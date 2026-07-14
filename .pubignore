@@ -2,7 +2,7 @@
 .dart_tool/
 **/.dart_tool/
 build/
-models/
+/models/
 pubspec.lock
 *.log
 .DS_Store

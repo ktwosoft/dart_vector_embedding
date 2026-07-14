@@ -1,3 +1,8 @@
+## 0.1.1
+
+- Include the vendored llama.cpp `src/models` sources required by the native
+  CMake build; local GGUF test models remain excluded from the package.
+
 ## 0.1.0
 
 - Cross-platform Dart Native embedding package backed by vendored `llama.cpp` sources.

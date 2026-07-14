@@ -8,8 +8,9 @@ pubspec.lock
 # Build output
 build/
 
-# Local models
-models/
+# Local test models. The leading slash deliberately does not ignore
+# third_party/llama.cpp/src/models, which is required native source.
+/models/
 
 # IDE
 .idea/
