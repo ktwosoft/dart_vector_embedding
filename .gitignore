@@ -1,0 +1,23 @@
+# Dart / Flutter
+.dart_tool/
+**/.dart_tool/
+.packages
+pubspec.lock
+*.log
+
+# Build output
+build/
+
+# Local models
+models/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

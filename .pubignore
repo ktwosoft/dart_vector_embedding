@@ -1,0 +1,13 @@
+# Local and generated artifacts
+.dart_tool/
+**/.dart_tool/
+build/
+models/
+pubspec.lock
+*.log
+.DS_Store
+Thumbs.db
+
+# Maintainer-only docs and tools
+MODEL_SETUP.md
+tools/
